@@ -1,1 +1,1 @@
-# Distributed-library-management-system
+Sistem Perpustakaan Sederhana Berbasis Web Menggunakan Basis Data Terdistribusi

@@ -1,0 +1,73 @@
+body {
+    background-color: #f5f7fa;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.table th {
+    background-color: #39d7ff;
+    color: white;
+}
+
+/* Dark Mode */
+body.dark {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark .card {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+body.dark .table {
+    color: #fff;
+}
+
+body.dark .table th {
+    background-color: #333;
+}
+
+body.dark .navbar {
+    background-color: #222 !important;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+body{font-family:Arial}
+.card{border-radius:12px}
+
+.dropdown-menu {
+    border-radius: 12px;
+}
+
+.dropdown-item:hover {
+    background-color: #f1f5f9;
+}
+
+.dropdown-item i {
+    width: 18px;
+    text-align: center;
+}
+
+.brand-title {
+    font-size: 24px;
+    font-weight: 700;
+}
